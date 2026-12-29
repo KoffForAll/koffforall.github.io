@@ -1,6 +1,6 @@
 # KoffForAll portfolio
 
-A small static portfolio for KoffForAll's public projects: seven current items — two apps, three Omarchy themes, and two topbar widgets. It is an independent community project, not an official Omarchy site, and is not affiliated with or endorsed by Omarchy.
+A small static portfolio for KoffForAll's public projects: eight current items — two apps, three Omarchy themes, and three topbar widgets. It is an independent community project, not an official Omarchy site, and is not affiliated with or endorsed by Omarchy.
 
 ## Local preview
 
@@ -29,7 +29,7 @@ This repository is not published by these files alone. After explicit approval, 
 
 ## Maintenance
 
-The seven current project cards are maintained manually in `index.html` (Uutiset maailmalta is OmaNews's earlier name and is not counted as a separate project):
+The eight current project cards are maintained manually in `index.html` (Uutiset maailmalta is OmaNews's earlier name and is not counted as a separate project):
 
 1. Skydeck
 2. OmaNews
@@ -38,6 +38,7 @@ The seven current project cards are maintained manually in `index.html` (Uutiset
 5. Deep Purple
 6. Skydeck topbar widget
 7. OmaNews unread-count widget
+8. Wallpaper Manager widget
 
 Edit card copy, links, descriptions and language attributes directly in `index.html`. The page has no generated content, CMS, API or tracking.
 
@@ -53,5 +54,6 @@ Assets in `assets/` are optimized copies of public files from KoffForAll reposit
 | `assets/frost-lich-king.webp` | `KoffForAll/frost-lich-king-omarchy-theme` | Optimized from the repository's `preview.png` |
 | `assets/lich-king.webp` | `KoffForAll/lich-king-omarchy-theme` | Optimized from the repository's `preview.png` |
 | `assets/deep-purple.webp` | `KoffForAll/deep-purple-omarchy-theme` | Optimized from the repository's `preview.png` |
+| `assets/wallpaper-manager.webp` | `KoffForAll/omarchy-wallpaper-manager` | Demo-library screenshot prepared for the portfolio using a synthetic library; no actual user files |
 
 No single license is claimed here for every project or asset. Each linked project and its files remain under that repository's own license and notices.
