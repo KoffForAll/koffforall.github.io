@@ -64,6 +64,7 @@ h1 { font-family:Georgia,"Times New Roman",serif; font-weight:500; font-size:cla
 .section-head h2 { font:500 clamp(2rem,4vw,3rem)/1.12 Georgia,serif; letter-spacing:-.035em; margin:0; }
 .section-head>p:not(.eyebrow) { color:var(--muted); margin:0; max-width:660px; font-size:.98rem; }
 .card-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; align-items:stretch; }
+.app-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
 .project-card,.widget-card { border:1px solid var(--line); background:var(--surface); min-width:0; overflow:hidden; }
 .project-card { display:flex; flex-direction:column; transition:border-color .18s ease,transform .18s ease; }
 .project-card:hover { border-color:#876d47; transform:translateY(-2px); }

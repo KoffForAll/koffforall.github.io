@@ -1,6 +1,6 @@
 # KoffForAll portfolio
 
-A small static portfolio for KoffForAll's public projects: three apps, three Omarchy themes, and the Skydeck topbar widget. It is an independent community project, not an official Omarchy site, and is not affiliated with or endorsed by Omarchy.
+A small static portfolio for KoffForAll's public projects: two apps, three Omarchy themes, and the Skydeck topbar widget. It is an independent community project, not an official Omarchy site, and is not affiliated with or endorsed by Omarchy.
 
 ## Local preview
 
@@ -29,15 +29,14 @@ This repository is not published by these files alone. After explicit approval, 
 
 ## Maintenance
 
-The seven project cards are maintained manually in `index.html`:
+The six project cards are maintained manually in `index.html`:
 
 1. Skydeck
 2. OmaNews
-3. Uutiset maailmalta
-4. Frost Lich King
-5. Lich King
-6. Deep Purple
-7. Skydeck topbar widget
+3. Frost Lich King
+4. Lich King
+5. Deep Purple
+6. Skydeck topbar widget
 
 Edit card copy, links, descriptions and language attributes directly in `index.html`. The page has no generated content, CMS, API or tracking.
 
@@ -49,7 +48,6 @@ Assets in `assets/` are optimized copies of public files from KoffForAll reposit
 | --- | --- | --- |
 | `assets/skydeck.svg` | `KoffForAll/skydeck` | Package icon from the project's PKGBUILD/icon files, simplified for the web |
 | `assets/omanews.svg` | `KoffForAll/OmaNews` | Package icon from the project's PKGBUILD/icon files, simplified for the web |
-| `assets/uutiset.svg` | `KoffForAll/uutiset` | Package icon from the project's PKGBUILD/icon files, simplified for the web |
 | `assets/skydeck-widget.webp` | `KoffForAll/skydeck-omarchy-plugin` | Public widget preview image, optimized and converted to WebP |
 | `assets/frost-lich-king.webp` | `KoffForAll/frost-lich-king-omarchy-theme` | Optimized from the repository's `preview.png` |
 | `assets/lich-king.webp` | `KoffForAll/lich-king-omarchy-theme` | Optimized from the repository's `preview.png` |
