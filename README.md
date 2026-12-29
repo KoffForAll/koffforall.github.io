@@ -1,6 +1,6 @@
 # KoffForAll portfolio
 
-A small static portfolio for KoffForAll's public projects: eight current items — two apps, three Omarchy themes, and three topbar widgets. It is an independent community project, not an official Omarchy site, and is not affiliated with or endorsed by Omarchy.
+A small static portfolio for KoffForAll's public projects: ten current items — three apps, three Omarchy themes, and four topbar widgets. It is an independent community project, not an official Omarchy site, and is not affiliated with or endorsed by Omarchy.
 
 ## Local preview
 
@@ -29,16 +29,18 @@ This repository is not published by these files alone. After explicit approval, 
 
 ## Maintenance
 
-The eight current project cards are maintained manually in `index.html` (Uutiset maailmalta is OmaNews's earlier name and is not counted as a separate project):
+The ten current project cards are maintained manually in `index.html` (Uutiset maailmalta is OmaNews's earlier name and is not counted as a separate project):
 
 1. Skydeck
 2. OmaNews
-3. Frost Lich King
-4. Lich King
-5. Deep Purple
-6. Skydeck topbar widget
-7. OmaNews unread-count widget
-8. Wallpaper Manager widget
+3. Startup Apps Manager
+4. Frost Lich King
+5. Lich King
+6. Deep Purple
+7. Skydeck topbar widget
+8. OmaNews unread-count widget
+9. Wallpaper Manager widget
+10. Startup apps rocket button
 
 Edit card copy, links, descriptions and language attributes directly in `index.html`. The page has no generated content, CMS, API or tracking.
 
@@ -55,5 +57,7 @@ Assets in `assets/` are optimized copies of public files from KoffForAll reposit
 | `assets/lich-king.webp` | `KoffForAll/lich-king-omarchy-theme` | Optimized from the repository's `preview.png` |
 | `assets/deep-purple.webp` | `KoffForAll/deep-purple-omarchy-theme` | Optimized from the repository's `preview.png` |
 | `assets/wallpaper-manager.webp` | `KoffForAll/omarchy-wallpaper-manager` | Demo-library screenshot prepared for the portfolio using a synthetic library; no actual user files |
+| `assets/startup-apps.svg` | Portfolio | Original rocket icon for the project card |
+| `assets/startup-apps.webp` | `KoffForAll/omarchy-startup-apps` | Illustrative preview rendered from synthetic startup assignments |
 
 No single license is claimed here for every project or asset. Each linked project and its files remain under that repository's own license and notices.
