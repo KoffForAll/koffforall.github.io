@@ -1,6 +1,6 @@
 # KoffForAll portfolio
 
-A small static portfolio for KoffForAll's public projects: two apps, three Omarchy themes, and the Skydeck topbar widget. It is an independent community project, not an official Omarchy site, and is not affiliated with or endorsed by Omarchy.
+A small static portfolio for KoffForAll's public projects: seven current items — two apps, three Omarchy themes, and two topbar widgets. It is an independent community project, not an official Omarchy site, and is not affiliated with or endorsed by Omarchy.
 
 ## Local preview
 
@@ -29,7 +29,7 @@ This repository is not published by these files alone. After explicit approval, 
 
 ## Maintenance
 
-The six project cards are maintained manually in `index.html`:
+The seven current project cards are maintained manually in `index.html` (Uutiset maailmalta is OmaNews's earlier name and is not counted as a separate project):
 
 1. Skydeck
 2. OmaNews
@@ -37,6 +37,7 @@ The six project cards are maintained manually in `index.html`:
 4. Lich King
 5. Deep Purple
 6. Skydeck topbar widget
+7. OmaNews unread-count widget
 
 Edit card copy, links, descriptions and language attributes directly in `index.html`. The page has no generated content, CMS, API or tracking.
 

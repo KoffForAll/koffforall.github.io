@@ -85,8 +85,15 @@ h3 { font-weight:650; letter-spacing:-.028em; font-size:clamp(1.25rem,2vw,1.54re
 .tag { color:var(--gold); text-transform:uppercase; font-size:.67rem; font-weight:700; letter-spacing:.09em; margin:0 0 10px; }
 .tag--icy { color:#91c8db; } .tag--violet { color:#c6a9e3; }
 .widget-card { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); align-items:center; }
+.widget-card + .widget-card { margin-top:18px; }
 .widget-media { padding:18px; background:#0f0f10; border-right:1px solid var(--line); }
 .widget-media img { width:100%; }
+.widget-sample { display:grid; gap:14px; justify-items:center; padding:30px 18px; border:1px solid var(--line); background:radial-gradient(ellipse at 50% 28%,#292218 0%,#131211 60%,#0c0c0d 100%); }
+.sample-pill { display:inline-flex; align-items:center; gap:10px; min-height:38px; padding:6px 12px 6px 8px; border:1px solid #51422b; background:#191713; box-shadow:0 10px 26px #00000066; }
+.sample-pill img { width:22px; height:22px; border-radius:6px; }
+.sample-label { color:var(--text); font-size:.8rem; font-weight:650; letter-spacing:-.01em; }
+.sample-count { display:inline-grid; place-items:center; min-width:26px; padding:2px 7px; border:1px solid var(--gold); background:var(--gold); color:#15110c; font-size:.78rem; font-weight:750; font-variant-numeric:tabular-nums; }
+.sample-caption { margin:0; color:var(--soft); text-align:center; font-size:.76rem; line-height:1.45; max-width:32ch; }
 .widget-copy { min-width:0; padding:clamp(20px,3vw,34px); }
 .site-footer { border-top:1px solid var(--line); background:#101010; }
 .footer-inner { display:flex; justify-content:space-between; align-items:center; gap:24px; padding-block:30px; }
