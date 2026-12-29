@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KoffForAll — Small tools. Better desktops.</title>
+  <meta name="description" content="KoffForAll makes small open-source tools for Omarchy and Linux desktops: Skydeck, OmaNews, Uutiset maailmalta, topbar and theme projects.">
+  <meta name="author" content="KoffForAll">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0c0c0d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KoffForAll — Small tools. Better desktops.">
+  <meta property="og:description" content="Small open-source tools and themes for Omarchy desktops, built in the open by KoffForAll.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main" data-fi="Siirry sisältöön">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="KoffForAll home">
+        <span class="brand-mark" aria-hidden="true">KF</span>
+        <span class="brand-name">KoffForAll</span>
+      </a>
+      <a href="#apps" data-fi="Sovellukset">Apps</a>
+      <a href="#themes" data-fi="Teemat">Themes</a>
+      <a href="#widget" data-fi="Widgetti">Widget</a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="fi" aria-pressed="false" lang="fi">FI</button>
+      </div>
+      <a class="nav-github" href="https://github.com/KoffForAll" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow" data-fi="Riippumattomat yhteisöprojektit">Independent community projects</p>
+        <h1 id="hero-title" data-fi="Pieniä työkaluja. Parempi työpöytä.">Small tools. Better desktops.</h1>
+        <p class="hero-lead" data-fi="KoffForAll rakentaa avoimen lähdekoodin työkaluja, widgettejä ja teemoja Omarchylle ja Linux-työpöydille — rauhalliseen tahtiin ja julkisesti.">KoffForAll builds open-source tools, widgets and themes for Omarchy and Linux desktops — released in the open, at a considered pace.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#apps" data-fi="Tutustu projekteihin">Explore projects</a>
+          <a class="button button-secondary" href="https://github.com/KoffForAll" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+      <div class="hero-mark">
+        <div class="monogram" aria-hidden="true">
+          <span class="monogram-ring"></span>
+          <span class="monogram-letters">KF</span>
+          <span class="monogram-rule"></span>
+        </div>
+        <p class="hero-mark-label" data-fi="Avoin lähdekoodi · Omarchy-yhteisö">Open source · Omarchy community</p>
+        <div class="hero-stats" aria-label="Portfolio at a glance">
+          <div class="stat"><strong>3</strong><span data-fi="sovellusta">apps</span></div>
+          <div class="stat"><strong>3</strong><span data-fi="teemaa">themes</span></div>
+          <div class="stat"><strong>1</strong><span data-fi="widgetti">widget</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="section" id="apps" aria-labelledby="apps-title">
+        <div class="section-head">
+          <p class="eyebrow" data-fi="Sovellukset">Applications</p>
+          <h2 id="apps-title" data-fi="Sovellukset">Apps</h2>
+          <p data-fi="Keskittyneitä työpöytätyökaluja jokapäiväiseen käyttöön.">Focused desktop tools for everyday use.</p>
+        </div>
+        <div class="card-grid">
+          <article class="project-card">
+            <div class="card-body">
+              <div class="card-head">
+                <img class="project-icon" src="assets/skydeck.svg" alt="Skydeck app icon" loading="lazy">
+                <div>
+                  <p class="eyebrow" data-fi="Sää · Omarchy">Weather · Omarchy</p>
+                  <h3>Skydeck</h3>
+                </div>
+              </div>
+              <p data-fi="Monen paikan sää Omarchylle: Open-Meteon, Yrin ja FMI:n kolmen lähteen ennusteet, 24 tunnin ja 7 päivän näkymät sekä integrointi yläpalkkiin.">Multi-place weather for Omarchy with three-source forecasts from Open-Meteo, Yr and FMI, 24-hour and 7-day views, and topbar integration.</p>
+              <ul class="card-links">
+                <li><a href="https://github.com/KoffForAll/skydeck" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://github.com/KoffForAll/skydeck#build-and-install" target="_blank" rel="noopener noreferrer" data-fi="Rakenna ja asenna">Build &amp; install</a></li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="card-body">
+              <div class="card-head">
+                <img class="project-icon" src="assets/omanews.svg" alt="OmaNews app icon" loading="lazy">
+                <div>
+                  <p class="eyebrow" data-fi="Uutiset · Omarchy">News · Omarchy</p>
+                  <h3>OmaNews</h3>
+                </div>
+              </div>
+              <p data-fi="Suomalaisia ja maailman RSS-otsikoita näppäimistölähtöisessä lukijassa, mukana valinnainen offline-puhesynteesi Piperillä.">Finnish and world RSS headlines in a keyboard-first reader, with optional offline Piper speech.</p>
+              <p class="card-note" data-fi="Johdettu Uutiset maailmalta -projektista ja rakennettu Omarchylle.">A derivative of Uutiset maailmalta, built for Omarchy.</p>
+              <ul class="card-links">
+                <li><a href="https://github.com/KoffForAll/OmaNews" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://github.com/KoffForAll/OmaNews/releases/tag/v0.1.1" target="_blank" rel="noopener noreferrer" data-fi="Julkaisu v0.1.1">v0.1.1 release</a></li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="card-body">
+              <div class="card-head">
+                <img class="project-icon" src="assets/uutiset.svg" alt="Uutiset maailmalta app icon" loading="lazy">
+                <div>
+                  <p class="eyebrow" data-fi="Uutiset · Qt6/QML">News · Qt6/QML</p>
+                  <h3>Uutiset maailmalta</h3>
+                </div>
+              </div>
+              <p data-fi="Suomalaisia ja maailman otsikoita näppäimistölähtöisessä Qt6/QML-työpöytäsovelluksessa, mukana Android-versio — alkuperäinen projekti OmaNewsin taustalla.">Finnish and world headlines in a keyboard-first Qt6/QML desktop app with an Android build — the original project behind OmaNews.</p>
+              <ul class="card-links">
+                <li><a href="https://github.com/KoffForAll/uutiset" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="themes" aria-labelledby="themes-title">
+        <div class="section-head">
+          <p class="eyebrow" data-fi="Teemat">Themes</p>
+          <h2 id="themes-title" data-fi="Teemat">Themes</h2>
+          <p data-fi="Tunnelmallisia teemoja Omarchy-työpöydille, kukin neljällä taustakuvalla.">Atmospheric themes for Omarchy desktops, each with four wallpapers.</p>
+        </div>
+        <div class="card-grid">
+          <article class="project-card theme-card">
+            <div class="card-media">
+              <img src="assets/frost-lich-king.webp" alt="Frost Lich King theme preview: icy blue accents over a near-black desktop" loading="lazy">
+            </div>
+            <div class="card-body">
+              <p class="tag tag--icy" data-fi="Jäinen sininen · lähes musta">Icy blue · near-black</p>
+              <h3>Frost Lich King</h3>
+              <p data-fi="Jäinen sininen, lähes musta teema neljällä taustakuvalla.">An icy blue, near-black theme with four wallpapers.</p>
+              <ul class="card-links">
+                <li><a href="https://github.com/KoffForAll/frost-lich-king-omarchy-theme" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://themes.omarchy.org/themes/frost-lich-king-omarchy" target="_blank" rel="noopener noreferrer" data-fi="Marketplace">Marketplace</a></li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card theme-card">
+            <div class="card-media">
+              <img src="assets/lich-king.webp" alt="Lich King theme preview: moonlit slate desktop with gold accents" loading="lazy">
+            </div>
+            <div class="card-body">
+              <p class="tag tag--gold" data-fi="Kuutamonharmaa · kulta">Moonlit slate · gold</p>
+              <h3>Lich King</h3>
+              <p data-fi="Tumma fantasiamainen liusketeema kultaisilla korostuksilla ja neljällä taustakuvalla.">A dark fantasy moonlit-slate theme with gold accents and four wallpapers.</p>
+              <ul class="card-links">
+                <li><a href="https://github.com/KoffForAll/lich-king-omarchy-theme" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://themes.omarchy.org/themes/lich-king-omarchy" target="_blank" rel="noopener noreferrer" data-fi="Marketplace">Marketplace</a></li>
+              </ul>
+            </div>
+          </article>
+          <article class="project-card theme-card">
+            <div class="card-media">
+              <img src="assets/deep-purple.webp" alt="Deep Purple theme preview: black rock-stage desktop with violet and gold" loading="lazy">
+            </div>
+            <div class="card-body">
+              <p class="tag tag--violet" data-fi="Rocklava · violetti · kulta">Rock stage · violet · gold</p>
+              <h3>Deep Purple</h3>
+              <p data-fi="Musta rocklavateema violetilla ja kullalla sekä neljällä taustakuvalla.">A black rock-stage theme with violet and gold, and four wallpapers.</p>
+              <ul class="card-links">
+                <li><a href="https://github.com/KoffForAll/deep-purple-omarchy-theme" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="widget" aria-labelledby="widget-title">
+        <div class="section-head">
+          <p class="eyebrow" data-fi="Yläpalkki">Topbar</p>
+          <h2 id="widget-title" data-fi="Widgetti">Widget</h2>
+          <p data-fi="Sää yhden vilkaisun päässä Omarchyn yläpalkissa.">Weather at a glance in the Omarchy topbar.</p>
+        </div>
+        <article class="widget-card">
+          <div class="widget-media">
+            <img src="assets/skydeck-widget.webp" alt="Skydeck topbar widget preview showing current weather" loading="lazy">
+          </div>
+          <div class="widget-copy">
+            <p class="tag tag--gold" data-fi="Skydeck-kumppani">Skydeck companion</p>
+            <h3>Skydeck topbar widget</h3>
+            <p data-fi="Näyttää kotipaikan nykyisen sään — lämpötilan, tuulen ja sateen — Omarchyn yläpalkissa. Napsauta avataksesi Skydeckin.">Shows your home place’s current weather — temperature, wind and precipitation — in the Omarchy topbar. Click to open Skydeck.</p>
+            <p class="card-note" data-fi="Vaatii Skydeck-sovelluksen.">Requires the Skydeck app.</p>
+            <ul class="card-links">
+              <li><a href="https://github.com/KoffForAll/skydeck-omarchy-plugin" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+              <li><a href="https://omarchyplugins.com/plugin.html?id=antti.skydeck" target="_blank" rel="noopener noreferrer" data-fi="Omarchy Plugins">Omarchy Plugins</a></li>
+            </ul>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand" href="#top" aria-label="KoffForAll home">
+          <span class="brand-mark" aria-hidden="true">KF</span>
+          <span class="brand-name">KoffForAll</span>
+        </a>
+        <p data-fi="Yhteisön kehittämiä projekteja. Ei virallinen Omarchy-tuote eikä sidoksissa Omarchyyn.">Community-developed projects. Not official Omarchy, and not affiliated with or endorsed by Omarchy.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/KoffForAll" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#top" data-fi="Takaisin alkuun">Back to top</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
