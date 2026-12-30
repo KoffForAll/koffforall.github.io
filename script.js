@@ -2,7 +2,7 @@
   "use strict";
 
   const STORAGE_KEY = "koffforall-language";
-  const SUPPORTED = ["en", "fi"];
+  const SUPPORTED = ["auto", "en", "fi", "de"];
   const DEFAULT_LANG = "en";
   const FI_TITLE = "KoffForAll — Pieniä työkaluja. Parempi työpöytä.";
   const FI_ARIA_LABELS = {
@@ -11,6 +11,74 @@
     "Language": "Kieli",
     "Portfolio at a glance": "Portfolio yhdellä silmäyksellä"
   };
+
+  const DE_TEXT = {
+  "Skip to content": "Zum Inhalt springen",
+  "Apps": "Apps",
+  "Themes": "Themes",
+  "Widgets": "Widgets",
+  "Independent community projects": "Unabhängige Community-Projekte",
+  "Small tools. Better desktops.": "Kleine Tools. Bessere Desktops.",
+  "KoffForAll builds open-source tools, widgets and themes for Omarchy and Linux desktops — released in the open, at a considered pace.": "KoffForAll entwickelt Open-Source-Tools, Widgets und Themes für Omarchy- und Linux-Desktops — offen veröffentlicht und in bedächtigem Tempo.",
+  "Explore projects": "Projekte entdecken",
+  "Open source · Omarchy community": "Open Source · Omarchy-Community",
+  "apps": "Apps",
+  "themes": "Themes",
+  "widgets": "Widgets",
+  "Applications": "Anwendungen",
+  "Focused tools for everyday use. Android APKs are ARM64 community previews from GitHub, not Google Play releases.": "Fokussierte Werkzeuge für den Alltag. Android-APKs sind ARM64-Community-Vorschauen von GitHub und keine Google-Play-Veröffentlichungen.",
+  "Weather · Omarchy & Android": "Wetter · Omarchy & Android",
+  "Multi-place weather for Omarchy with three-source forecasts from Open-Meteo, Yr and FMI, 24-hour and 7-day views, cycling weather and 1–3 hour ride suggestions with forecast estimates, and topbar integration.": "Wetter für mehrere Orte für Omarchy mit Vorhersagen aus drei Quellen von Open-Meteo, Yr und FMI, 24-Stunden- und 7-Tage-Ansichten, Fahrradwetter und Vorschlägen für 1–3-stündige Radtouren samt Vorhersage-Einschätzungen sowie Topbar-Integration.",
+  "Build & install": "Bauen & installieren",
+  "v0.3.0 release": "v0.3.0-Version",
+  "Android APK (preview)": "Android-APK (Vorschau)",
+  "News · Omarchy & Android": "Nachrichten · Omarchy & Android",
+  "Finnish and world RSS headlines in a keyboard-first reader, with optional offline Piper speech and an optional unread-count topbar widget (not Marketplace listed).": "Finnische und internationale RSS-Schlagzeilen in einem tastaturorientierten Reader mit optionaler Offline-Sprachausgabe von Piper und einem optionalen Topbar-Widget für die Anzahl ungelesener Nachrichten (nicht im Marketplace gelistet).",
+  "Adjustable 100–180% text size and smooth Android scrolling. Previously known as Uutiset maailmalta.": "Einstellbare Textgröße von 100–180 % und flüssiges Scrollen unter Android. Früher bekannt als Uutiset maailmalta.",
+  "v0.3.1 release": "v0.3.1-Version",
+  "Linux package (Arch x86_64)": "Linux-Paket (Arch x86_64)",
+  "Startup apps · Omarchy": "Autostart-Apps · Omarchy",
+  "Choose which apps open at login and on which workspaces. See assigned and free startup workspaces immediately, change individual placements, and review before saving. Supports installed web apps.": "Wähle aus, welche Apps beim Anmelden und auf welchen Arbeitsbereichen geöffnet werden. Zugewiesene und freie Arbeitsbereiche für den Autostart werden sofort angezeigt, einzelne Platzierungen lassen sich ändern und vor dem Speichern prüfen. Installierte Web-Apps werden unterstützt.",
+  "A lightweight keyboard-first terminal picker with a bundled topbar rocket button.": "Ein schlanker, tastaturorientierter Terminal-Auswähler mit integriertem Raketen-Button in der Topbar.",
+  "Install": "Installieren",
+  "v1.0.0 release": "v1.0.0-Version",
+  "Atmospheric themes for Omarchy desktops, each with four wallpapers.": "Atmosphärische Themes für Omarchy-Desktops, jedes mit vier Hintergrundbildern.",
+  "Icy blue · near-black": "Eisblau · Fast-Schwarz",
+  "An icy blue, near-black theme with four wallpapers.": "Ein eisblaues, fast schwarzes Theme mit vier Hintergrundbildern.",
+  "Marketplace": "Marketplace",
+  "Moonlit slate · gold": "Mondlicht-Schiefer · Gold",
+  "A dark fantasy moonlit-slate theme with gold accents and four wallpapers.": "Ein düsteres Fantasy-Theme in Mondlicht-Schiefer mit Goldakzenten und vier Hintergrundbildern.",
+  "Rock stage · violet · gold": "Rockbühne · Violett · Gold",
+  "A black rock-stage theme with violet and gold, and four wallpapers.": "Ein schwarzes Rockbühnen-Theme mit Violett und Gold sowie vier Hintergrundbildern.",
+  "Topbar": "Topbar",
+  "Weather, unread news, wallpapers and startup apps from the Omarchy topbar.": "Wetter, ungelesene Nachrichten, Hintergrundbilder und Autostart-Apps direkt aus der Omarchy-Topbar.",
+  "Skydeck companion": "Skydeck-Begleiter",
+  "Shows your home place’s current weather — temperature, wind and precipitation — in the Omarchy topbar. Click to open Skydeck.": "Zeigt das aktuelle Wetter für deinen Heimatort — Temperatur, Wind und Niederschlag — in der Omarchy-Topbar. Klicke, um Skydeck zu öffnen.",
+  "Requires the Skydeck app.": "Erfordert die Skydeck-App.",
+  "Omarchy Plugins": "Omarchy-Plugins",
+  "Illustrative example · count 12 is not real unread data": "Illustratives Beispiel · Anzahl 12 entspricht keinen echten ungelesenen Daten",
+  "OmaNews companion": "OmaNews-Begleiter",
+  "Shows the last saved unread news count in the Omarchy topbar. Click to open OmaNews. It does not fetch news automatically.": "Zeigt die zuletzt gespeicherte Anzahl ungelesener Nachrichten in der Omarchy-Topbar. Klicke, um OmaNews zu öffnen. Es ruft die Nachrichten nicht automatisch ab.",
+  "Requires OmaNews 0.2.0+. Not listed in the Marketplace.": "Erfordert OmaNews 0.2.0+. Nicht im Marketplace gelistet.",
+  "Manual install": "Manuelle Installation",
+  "Wallpapers · Omarchy": "Hintergrundbilder · Omarchy",
+  "Pick a wallpaper from all themes and Pictures without changing the active theme. Fast scroll, cached thumbnails, search and filters, favorites and recent, a large preview and an explicit Apply.": "Wähle ein Hintergrundbild aus allen Themes und dem Pictures-Ordner aus, ohne das aktive Theme zu wechseln. Schnelles Scrollen, zwischengespeicherte Vorschaubilder, Suche und Filter, Favoriten und Zuletzt verwendet, eine große Vorschau und ein explizites Anwenden.",
+  "Install from GitHub or manually until Marketplace approval. The screenshot shows a synthetic demo library, not actual user files.": "Installation von GitHub oder manuell, bis zur Freigabe im Marketplace. Der Screenshot zeigt eine synthetische Demo-Bibliothek, keine echten Dateien von Nutzern.",
+  "v1.1.1 release": "v1.1.1-Version",
+  "Manual install & update": "Manuelle Installation & Aktualisierung",
+  "Startup Apps Manager companion": "Startup Apps Manager-Begleiter",
+  "Startup apps rocket button": "Raketen-Button für Autostart-Apps",
+  "Open the login-app and workspace picker with one click on the bar's rocket icon. No background fetching.": "Öffnet die Auswahl für Anmelde-Apps und Arbeitsbereiche mit einem Klick auf das Raketensymbol in der Leiste. Kein Abrufen im Hintergrund.",
+  "Bundled with Startup Apps Manager 1.0.0. Not listed in the Marketplace. Illustrative preview uses demo data only.": "Mitgeliefert mit Startup Apps Manager 1.0.0. Nicht im Marketplace gelistet. Die illustrative Vorschau verwendet ausschließlich Demo-Daten.",
+  "Install with the app": "Mit der App installieren",
+  "Community-developed projects. Not official Omarchy, and not affiliated with or endorsed by Omarchy.": "Von der Community entwickelte Projekte. Kein offizielles Omarchy und weder mit Omarchy verbunden noch von Omarchy empfohlen.",
+  "Back to top": "Nach oben",
+  "Primary navigation": "Hauptnavigation",
+  "KoffForAll home": "KoffForAll-Startseite",
+  "Language": "Sprache",
+  "Portfolio at a glance": "Portfolio auf einen Blick",
+  "KoffForAll — Small tools. Better desktops.": "KoffForAll — Kleine Tools. Bessere Desktops."
+};
 
   const originalTitle = document.title;
   const textNodes = Array.from(document.querySelectorAll("[data-fi]")).map((el) => ({
@@ -45,24 +113,33 @@
     }
   }
 
+  function browserLanguage() {
+    const languages = navigator.languages || [navigator.language || DEFAULT_LANG];
+    for (const code of languages) {
+      const base = String(code).toLowerCase().split(/[-_]/)[0];
+      if (base === "fi" || base === "en" || base === "de") return base;
+    }
+    return DEFAULT_LANG;
+  }
   function applyLanguage(lang) {
-    const next = SUPPORTED.includes(lang) ? lang : DEFAULT_LANG;
+    const choice = SUPPORTED.includes(lang) ? lang : "auto";
+    const next = choice === "auto" ? browserLanguage() : choice;
     const isFinnish = next === "fi";
 
     document.documentElement.lang = next;
-    document.title = isFinnish ? FI_TITLE : originalTitle;
+    document.title = isFinnish ? FI_TITLE : next === "de" ? DE_TEXT[originalTitle] || originalTitle : originalTitle;
 
     for (const item of textNodes) {
-      item.el.textContent = isFinnish ? item.fi : item.en;
+      item.el.textContent = isFinnish ? item.fi : next === "de" ? DE_TEXT[item.en] || DE_TEXT[item.en.trim()] || item.en : item.en;
     }
 
     for (const item of ariaNodes) {
-      const label = isFinnish ? FI_ARIA_LABELS[item.en] || item.en : item.en;
+      const label = isFinnish ? FI_ARIA_LABELS[item.en] || item.en : next === "de" ? DE_TEXT[item.en] || item.en : item.en;
       item.el.setAttribute("aria-label", label);
     }
 
     for (const button of buttons) {
-      button.setAttribute("aria-pressed", String(button.getAttribute("data-lang") === next));
+      button.setAttribute("aria-pressed", String(button.getAttribute("data-lang") === choice));
     }
   }
 
@@ -75,5 +152,6 @@
     });
   }
 
-  applyLanguage(readStoredLanguage() || DEFAULT_LANG);
+  applyLanguage(readStoredLanguage() || "auto");
+  window.addEventListener("languagechange", () => { if ((readStoredLanguage() || "auto") === "auto") applyLanguage("auto"); });
 })();
