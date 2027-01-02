@@ -135,3 +135,22 @@ h3 { font-weight:650; letter-spacing:-.028em; font-size:clamp(1.25rem,2vw,1.54re
 @media(prefers-reduced-motion:reduce) {
   *,*::before,*::after { scroll-behavior:auto !important; transition:none !important; animation:none !important; }
 }
+
+
+/* Actual app previews use illustrative data; full-resolution images open on click. */
+.app-preview-card { border:1px solid var(--line); background:var(--panel,#151515); padding:clamp(16px,2.7vw,32px); margin-block:18px; }
+.app-preview-heading { display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 18px; margin-bottom:18px; }
+.app-preview-heading h3 { margin:0; }
+.app-preview-heading span,.app-preview-grid figcaption { color:var(--soft); font-size:.84rem; }
+.app-preview-grid { display:grid; grid-template-columns:minmax(0,3fr) minmax(0,1.25fr); gap:clamp(12px,2.5vw,28px); align-items:start; }
+.app-preview-grid figure { min-width:0; margin:0; }
+.app-preview-grid figcaption { margin:0 0 8px; }
+.app-preview-grid a { display:block; border:1px solid var(--line); background:#0b0c0f; overflow:hidden; }
+.app-preview-grid a:hover,.app-preview-grid a:focus-visible { border-color:var(--gold); }
+.app-preview-grid img { display:block; width:100%; height:auto; }
+.app-preview-phone { width:100%; max-width:284px; justify-self:center; }
+.app-preview-note { margin:14px 0 0; }
+@media(max-width:700px) {
+  .app-preview-grid { grid-template-columns:1fr; }
+  .app-preview-phone { justify-self:start; max-width:284px; }
+}

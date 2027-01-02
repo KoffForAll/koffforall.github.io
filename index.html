@@ -25,6 +25,7 @@
         <span class="brand-name">KoffForAll</span>
       </a>
       <a href="#apps" data-fi="Sovellukset">Apps</a>
+      <a href="#app-previews" data-fi="Kuvat">Screenshots</a>
       <a href="#themes" data-fi="Teemat">Themes</a>
       <a href="#widget" data-fi="Widgetit">Widgets</a>
       <div class="lang-switch" role="group" aria-label="Language">
@@ -84,6 +85,7 @@
               <p data-fi="Monen paikan sää Omarchylle: Open-Meteon, Yrin ja FMI:n kolmen lähteen ennusteet, 24 tunnin ja 7 päivän näkymät, pyöräilysää sekä 1–3 tunnin lenkkiehdotukset ennustearvioineen ja integrointi yläpalkkiin.">Multi-place weather for Omarchy with three-source forecasts from Open-Meteo, Yr and FMI, 24-hour and 7-day views, cycling weather and 1–3 hour ride suggestions with forecast estimates, and topbar integration.</p>
               <p class="card-note" data-fi="Automaattipäivitys ja ennusteen tuoreustieto; Android-widget päivittyy myös sovelluksen ollessa suljettuna.">Automatic refresh and forecast freshness; the Android widget also updates when the app is closed.</p>
               <ul class="card-links">
+                <li><a href="#skydeck-preview" data-fi="Käyttöliittymäkuvat">App screenshots</a></li>
                 <li><a href="https://github.com/KoffForAll/skydeck" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                 <li><a href="https://github.com/KoffForAll/skydeck#build-and-install" target="_blank" rel="noopener noreferrer" data-fi="Rakenna ja asenna">Build &amp; install</a></li>
                 <li><a href="https://github.com/KoffForAll/skydeck/releases/tag/v0.4.1" target="_blank" rel="noopener noreferrer" data-fi="Julkaisu v0.4.1">v0.4.1 release</a></li>
@@ -105,6 +107,7 @@
               <p class="card-note" data-fi="Säädettävä tekstikoko 100–180 % ja pehmeä Android-skrollaus. Tunnettiin aiemmin nimellä Uutiset maailmalta.">Adjustable 100–180% text size and smooth Android scrolling. Previously known as Uutiset maailmalta.</p>
               <p class="card-note" data-fi="Automaattinen uutispäivitys; Linuxissa myös suljetun lukijan taustahaku, kun ajastin on käytössä.">Automatic news refresh; on Linux, also background updates with the reader closed when the timer is enabled.</p>
               <ul class="card-links">
+                <li><a href="#omanews-preview" data-fi="Käyttöliittymäkuvat">App screenshots</a></li>
                 <li><a href="https://github.com/KoffForAll/OmaNews" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                 <li><a href="https://github.com/KoffForAll/OmaNews/releases/tag/v0.4.2" target="_blank" rel="noopener noreferrer" data-fi="Linux 0.4.2 / Android 0.4.1">Linux 0.4.2 / Android 0.4.1</a></li>
                 <li><a href="https://github.com/KoffForAll/OmaNews/releases/download/v0.4.2/OmaNews-0.4.1-android-arm64.apk" target="_blank" rel="noopener noreferrer" data-fi="Android APK (kokeiluversio)">Android APK (preview)</a></li>
@@ -131,6 +134,41 @@
             </div>
           </article>
         </div>
+      </section>
+
+      <section class="section" id="app-previews" aria-labelledby="previews-title">
+        <div class="section-head">
+          <p class="eyebrow" data-fi="Käyttöliittymä">Interface</p>
+          <h2 id="previews-title" data-fi="Sovellukset käytössä">App screenshots</h2>
+          <p data-fi="Aidot käyttöliittymät, kuvitteelliset esimerkkitiedot. Napsauta kuvaa nähdäksesi sen täydessä koossa.">Actual interfaces with fictional demo data. Click any screenshot to view it at full size.</p>
+        </div>
+        <article class="app-preview-card" id="skydeck-preview">
+          <div class="app-preview-heading"><h3>Skydeck</h3><span data-fi="Esimerkki sääennusteesta">Sample weather forecast</span></div>
+          <div class="app-preview-grid">
+            <figure>
+              <figcaption data-fi="Linux-työpöytä">Linux desktop</figcaption>
+              <a href="assets/skydeck-desktop.webp" target="_blank" rel="noopener noreferrer"><img src="assets/skydeck-desktop.webp" width="1100" height="720" alt="Skydeck desktop weather dashboard with synthetic forecast" loading="lazy"></a>
+            </figure>
+            <figure class="app-preview-phone">
+              <figcaption data-fi="Android-tyylinen mobiilinäkymä">Android-style mobile layout</figcaption>
+              <a href="assets/skydeck-mobile.webp" target="_blank" rel="noopener noreferrer"><img src="assets/skydeck-mobile.webp" width="800" height="1720" alt="Skydeck mobile interface with synthetic forecast" loading="lazy"></a>
+            </figure>
+          </div>
+        </article>
+        <article class="app-preview-card" id="omanews-preview">
+          <div class="app-preview-heading"><h3>OmaNews</h3><span data-fi="Kuvitteellisia demo-otsikoita">Fictional demo headlines</span></div>
+          <div class="app-preview-grid">
+            <figure>
+              <figcaption data-fi="Linux-työpöytä">Linux desktop</figcaption>
+              <a href="assets/omanews-desktop.webp" target="_blank" rel="noopener noreferrer"><img src="assets/omanews-desktop.webp" width="1120" height="780" alt="OmaNews desktop reader with fictional headlines" loading="lazy"></a>
+            </figure>
+            <figure class="app-preview-phone">
+              <figcaption data-fi="Android-tyylinen mobiilinäkymä">Android-style mobile layout</figcaption>
+              <a href="assets/omanews-mobile.webp" target="_blank" rel="noopener noreferrer"><img src="assets/omanews-mobile.webp" width="420" height="900" alt="OmaNews mobile reader with fictional headlines" loading="lazy"></a>
+            </figure>
+          </div>
+        </article>
+        <p class="card-note app-preview-note" data-fi="Mobiilikuvat on tuotettu samalla käyttöliittymällä, jota Android-versiot käyttävät. Ne on renderöity tietokoneella; eivät käyttäjän henkilökohtaisia tietoja.">Mobile previews use the same layouts as the Android apps, rendered on a desktop. No personal user data is shown.</p>
       </section>
 
       <section class="section" id="themes" aria-labelledby="themes-title">
